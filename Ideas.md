@@ -15,6 +15,12 @@ FOSS4G-EU, June 19, 2017: can instead of Notification, a "script" be called. For
 
 FOSS4G-NL, June 28, 2017. Instead of globally configured email addresses notify owner/or configured email for Resource.
 
+See issue #15.
+
+## Allow for Resources with Authorization
+
+FOSS4G-NL, June 28, 2017. See issue #9. Need to be able to configure, mainly user/password for HTTP Basic Auth.
+
 ## INSPIRE QoS Testing
 
 FOSS4G-EU, June 19, 2017: Alexander Kotschev. INSPIRE-compliant OWS Services (WMS, WFS etc) have specific QoS requirements. Can we apply/develop these type of tests? For example a WMS needs to respond within N msec, response within N secs, N parallel requests etc.
@@ -34,6 +40,7 @@ FOSS4G-EU, June 19, 2017: what is available to test if responses complete within
 ## Flexible Scheduling, Scheduling per Resource/Probe
 
 Now only via cronjobs, all is tested. Can we have e.g. some tests run once a day, others every 10 minutes?
+See issue #132.
 
 
 
