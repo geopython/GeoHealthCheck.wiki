@@ -56,7 +56,7 @@ Default JSON. Explicit formatting via `f=` parameter.
 
 A GHC `Resource` is of a certain type, e.g. `OGC:WMS`. It can have one or more `Tags`.
 A `Resource` has one or more `Probes`. A `Probe` embodies the healthcheck itself.
-The `Run` is a the result of executing a `Probe`.
+The `Run` is a the result of executing all `Probes` for a `Resource`.
 
 Below are the request URIs (GET). Note that each request is prefixed with `/api/v1.0/`.
 
