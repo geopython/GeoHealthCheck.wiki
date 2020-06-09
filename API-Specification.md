@@ -33,7 +33,7 @@ Will follow principles of the [OpenAPI Specification - OAS - v3](http://spec.ope
 
 ### Resources
 Within GHC the terminology for an service endpoint is `Resource`. This is the same term used in REST API design.
-To avoid confusion the "GHC Resource" is always written with a capital R.
+To avoid confusion the "GHC Resource" is always written with a capital R. Plus we favor the term "endpoint" for API resources.
 
 So the GHC Resource is the main API resource.
 
@@ -45,3 +45,33 @@ http[s]://<GHC instance URL>/api/v1.0
 ```
 
 This root API should return a list of endpoints provided by the API.
+
+### Authentication
+Is not supported in the first version. 
+
+### Response format
+Default JSON. Explicit formatting via `f=` parameter.
+
+### Requests
+
+A GHC `Resource` is of a certain type, e.g. `OGC:WMS`. It can have one or more `Tags`.
+A `Resource` has one or more `Probes`. A `Probe` embodies the healthcheck itself.
+The `Run` is a the result of executing a `Probe`.
+
+Below are the request URIs (GET). Note that each request is prefixed with `/api/v1.0/`.
+
+| URI  |What   |
+|---|---|
+| `/resources`  | get all Resources  |
+| `/resources/types`  | get all Types  |
+| `/resources/types/{type}`  | get all Resources of type `{type}`  |
+| `/resources/tags`  | get all `Tags` |
+| `/resources/tags/{tag}`  | get all Resources with `Tag` `{tag}`  |
+| `/resources/{id}`  | get `Resource` with `id` `{id}`  |
+| `/resources/{id}/probes`  | get `Probes` of `Resource` with `id` `{id}`  (needed?)|
+| `/resources/{id}/probes/{probeID}`  | get `Probe` with `probeID`  of `Resource` with `id` `{id}`  (needed?)|
+| `/resources/{id}/runs`  | get `Runs` of `Resource` with `id` `{id}`|
+| `/resources/{id}/runs/{runID}`  | get `Run` with `runID`  of `Resource` with `id` `{id}`|
+| `/resources/{id}/details`  | get details of `Resource` with `id` `{id}`  |
+
+
