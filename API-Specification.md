@@ -60,18 +60,45 @@ The `Run` is a the result of executing a `Probe`.
 
 Below are the request URIs (GET). Note that each request is prefixed with `/api/v1.0/`.
 
-| URI  |What   |
-|---|---|
-| `/resources`  | get all Resources  |
-| `/resources/types`  | get all Types  |
-| `/resources/types/{type}`  | get all Resources of type `{type}`  |
-| `/resources/tags`  | get all `Tags` |
-| `/resources/tags/{tag}`  | get all Resources with `Tag` `{tag}`  |
-| `/resources/{id}`  | get `Resource` with `id` `{id}`  |
-| `/resources/{id}/probes`  | get `Probes` of `Resource` with `id` `{id}`  (needed?)|
-| `/resources/{id}/probes/{probeID}`  | get `Probe` with `probeID`  of `Resource` with `id` `{id}`  (needed?)|
-| `/resources/{id}/runs`  | get `Runs` of `Resource` with `id` `{id}`|
-| `/resources/{id}/runs/{runID}`  | get `Run` with `runID`  of `Resource` with `id` `{id}`|
-| `/resources/{id}/details`  | get details of `Resource` with `id` `{id}`  |
+|URI|Parameters|Result|
+|---|---|---|
+| `/resources`  |None| List of all the resources.|
+| `/resources/types`  |None| List of all the resource types.  |
+| `/resources/types/{type}`  |type: The type of resource| List containing all resources of a specified type.  |
+| `/resources/tags`  |None| List of all the tags for all resources. |
+| `/resources/tags/{tag}`  |tag: The tag describing the resources| List of all the resources containing this tag.|
+| `/resources/{id}`  |id: The id of the resource| The resource with its general properties. |
+| `/resources/{id}/probes`  |id: The id of the resource| A list of probes for this resource (needed?)|
+| `/resources/{id}/probes/{probeID}`  |id: The id of the resource, probeID: The id of the probe | Detailed information of the probe  (needed?)|
+| `/resources/{id}/runs`  |id: The id of the resource| A list of runs for this resource|
+| `/resources/{id}/runs/{runID}`  |id: The id of the resource - runID: The id of the run | Detailed information of the run.|
+| `/resources/{id}/details`  |id: The id of the resource| The details of the resource.  |
+
+### Response Data
+
+Resources properties
+
+Property name	Description
+Id	The unique id representing this resource.
+Name	The name of this resource.
+Type	The resource type, for example wms
+Enabled	Boolean: Is this resource enabled?
+Tags	List of tags for this resource
+Owner	The owner of this resource
+Run every	The interval at which this resource runs its probes
+LastRunID	The ID of the last run, can be used to get information of the last run via /resources/{id}/runs/{LastRunID}.
+
+Details properties
+Property name	Description
+Authentication		The authentication details for this resource
+Notify emails	List of email addresses used for notifying on status change of the resource
+Notify web hooks	List of web hooks used for notifying on status change
+
+Run properties
+Property name	Description
+Id	The unique id representing this run.
+Result	The result of the this run.
+DateTime	The date and time of this run.
+Error message	Optional the error message returned by the probe.
 
 
