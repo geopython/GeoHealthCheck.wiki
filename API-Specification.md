@@ -1,5 +1,5 @@
 # GeoHealthCheck API
-Original API spec author: Jeroen Wisse (province of Zeeland, The Netherlands)
+Original API spec author: Jeroen Wisse (province of Zeeland, The Netherlands).   
 General principles and conventions came out of an email exchange between Jeroen and [Just van den Broecke](https://github.com/justb4) in June 2020.
 
 ## Background
