@@ -60,7 +60,7 @@ The `Run` is a the result of executing a `Probe`.
 
 Below are the request URIs (GET). Note that each request is prefixed with `/api/v1.0/`.
 
-|URI|Parameters|Result|
+|**URI**|**Parameters**|**Result**|
 |---|---|---|
 | `/resources`  |None| List of all the resources.|
 | `/resources/types`  |None| List of all the resource types.  |
@@ -76,29 +76,33 @@ Below are the request URIs (GET). Note that each request is prefixed with `/api/
 
 ### Response Data
 
-Resources properties
+#### Resources properties
 
-Property name	Description
-Id	The unique id representing this resource.
-Name	The name of this resource.
-Type	The resource type, for example wms
-Enabled	Boolean: Is this resource enabled?
-Tags	List of tags for this resource
-Owner	The owner of this resource
-Run every	The interval at which this resource runs its probes
-LastRunID	The ID of the last run, can be used to get information of the last run via /resources/{id}/runs/{LastRunID}.
+|**Property**|**Type**|**Description**|
+|---|---|---|
+| `Id`|integer|	The unique id representing this Resource.|
+| `Name`|string|The name of this Resource.|
+| `Type`|string|The Resource type, for example `OGC:WMS`|
+| `Enabled`|Boolean|Is this resource enabled?|
+| `Tags`|string array|List of tags for this resource|
+| `Owner`|string|The owner of this resource|
+| `Run_every`|integer|The interval (minutes) at which this resource runs its probes|
+| `LastRunID`|integer|The ID of the last run, can be used to get information of the last run via /resources/{id}/runs/{LastRunID}.|
 
-Details properties
-Property name	Description
-Authentication		The authentication details for this resource
-Notify emails	List of email addresses used for notifying on status change of the resource
-Notify web hooks	List of web hooks used for notifying on status change
+#### Resource Details properties
+|**Property**|**Type**|**Description**|
+|---|---|---|
+| `Authentication`|object|The authentication details for this resource|
+| `Notify emails`|string array|List of email addresses used for notifying on status change of the resource|
+| `Notify web hooks`|string array|List of web hooks used for notifying on status change|
 
-Run properties
-Property name	Description
-Id	The unique id representing this run.
-Result	The result of the this run.
-DateTime	The date and time of this run.
-Error message	Optional the error message returned by the probe.
+#### Run properties
+|**Property**|**Type**|**Description**|
+|---|---|---|
+| `Id`|integer|The unique id representing this run.|
+| `Result`|boolean|The result of the this run.|
+| `DateTime`|string (ISO 8601 formatted)|The date and time of this run.|
+| `Error message`|string|Optional the error message returned by the probe.|
+
 
 
