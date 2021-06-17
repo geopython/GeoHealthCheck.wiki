@@ -3,5 +3,8 @@ available at http://docs.geohealthcheck.org
 
 ## Contents
 
-[Ideas](Ideas)
+* [Ideas](Ideas)
+* [API Specification](API-Specification)
+
+
 
