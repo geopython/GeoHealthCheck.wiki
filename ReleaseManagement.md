@@ -69,7 +69,8 @@ Create a release on GitHub.
 - Release description should be:
   - `GeoHealthCheck x.y.z has been released. See the [Milestone](URL) for more information.`
     - `URL` should be a link to the Milestone
-- Note that the GitHub CI will also automatically build/push a Docker Image to DockerHub tagged with the GH Tag
+- GitHub CI will also automatically build/push a Docker Image to DockerHub tagged with the release number on the 'release Event'.
+- Wait to see that Docker Image appear on DockerHub
 
 ## Step 6
 
