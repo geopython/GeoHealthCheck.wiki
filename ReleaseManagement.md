@@ -27,7 +27,6 @@ Create a release tag against master:
 - Add upgrade notes section to `docs/install.py`. As a minimum add a link to the closed Milestone (see above)
 - In particular mention DB-upgrade specifics if present. Docker Images will automatically do Alembic DB-upgrades
 - Commit the above updates
-- Wait for the complete CI (Tests and Docker `latest` build/push) to finish with success. Follow in [Actions](https://github.com/geopython/GeoHealthCheck/actions).
 
 ```bash
 # in branch master
@@ -35,6 +34,10 @@ git add .
 git commit -m 'update release info for VERSION x.y.z'
 git push origin master # or branch if releasing from a branch
 ```
+
+- Wait for the complete CI (Tests and Docker `latest` build/push) to finish with success. Follow in [Actions](https://github.com/geopython/GeoHealthCheck/actions).
+
+### Release Tagging
 
 Release tags are in the format `x.y.z`
 
