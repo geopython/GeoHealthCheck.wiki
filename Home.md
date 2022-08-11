@@ -5,6 +5,8 @@ available at http://docs.geohealthcheck.org
 
 * [Ideas](Ideas)
 * [API Specification](API-Specification)
+* [Release Management](ReleaseManagement)
+
 
 
 
