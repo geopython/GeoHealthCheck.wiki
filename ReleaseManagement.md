@@ -2,16 +2,14 @@ The following are step by step instructions on how to create a release.
 
 ## Building the Release Packages
 
-### Source Code
-
-#### Step 1
+### Step 1
 Make sure the source builds and works locally also with Docker, and the docs build with no errors.
 Run `flake8` in root to ensure code follows project Python coding conventions.
 
-#### Step 2
+### Step 2
 Make sure the source passes GitHub Actions CI and unit tests, also for the Docker Image.
 
-#### Step 3
+### Step 3
 Each release is related to a GitHub Milestone named Version x.y.z. 
 It contains all (closed) issues and PRs tagged with that Milestone.
 So that Milestone is basically the Changelog for the release. 
@@ -23,7 +21,7 @@ Actions:
 - Move any open issues to future Milestone(s). 
 - Close the Milestone. 
 
-#### Step 4
+### Step 4
 Create a release tag against master:
 
 - Update `VERSION` with `x.y.z`
@@ -55,7 +53,7 @@ git tag -a x.y.z -m 'tagging x.y.z'
 git push --tags
 ```
 
-#### Step 5
+### Step 5
 
 Create a release on GitHub.
 
@@ -68,7 +66,7 @@ Create a release on GitHub.
     - `URL` should be a link to the Milestone
 - Note that the GitHub CI will also automatically build/push a Docker Image to DockerHub tagged with the GH Tag
 
-#### Step 6
+### Step 6
 
 - Update Gitter Channel [list](https://gitter.im/geopython/GeoHealthCheck): 
 
