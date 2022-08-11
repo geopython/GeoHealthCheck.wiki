@@ -55,7 +55,7 @@ git tag -a x.y.z -m 'tagging x.y.z'
 git push --tags
 ```
 
-### Step 5
+#### Step 5
 
 Create a release on GitHub.
 
