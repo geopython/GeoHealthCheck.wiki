@@ -36,6 +36,8 @@ git push origin master # or branch if releasing from a branch
 ```
 
 - Wait for the complete CI (Tests and Docker `latest` build/push) to finish with success. Follow in [Actions](https://github.com/geopython/GeoHealthCheck/actions).
+- Check if the Docker Image tagged `latest` is present on [DockerHub](https://hub.docker.com/r/geopython/geohealthcheck/)
+- Check if the demo site [demo.geohealthcheck.org](https://demo.geohealthcheck.org) is successfully reloaded (version info in bottom).
 
 ### Release Tagging
 
